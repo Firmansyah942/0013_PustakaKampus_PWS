@@ -6,17 +6,16 @@ const options = {
     info: {
       title: 'PustakaKampus REST API - Pengembangan Web Service',
       version: '1.0.0',
-      description:
-        'Dokumentasi REST API E-Library & Peminjaman Buku Perpustakaan Kampus (NIM: 20240140013 - Firmansyah)',
+      description: 'Dokumentasi REST API E-Library & Peminjaman Buku Perpustakaan Kampus (NIM: 20240140013 - Firmansyah)',
     },
     servers: [
       {
-        url: 'http://localhost:3000',
-        description: 'Local Development Server',
+        url: 'https://0013-pustaka-kampus-pws-qqzo.vercel.app',
+        description: 'Vercel Production Server',
       },
       {
-        url: 'https://0013-pustakakampus-pws.vercel.app',
-        description: 'Production Vercel Deployment',
+        url: 'http://localhost:3000',
+        description: 'Local Development Server',
       },
     ],
     components: {
@@ -33,4 +32,5 @@ const options = {
 };
 
 const swaggerSpec = swaggerJsdoc(options);
+
 module.exports = swaggerSpec;
