@@ -1,3 +1,4 @@
+const path = require('path');
 const swaggerJsdoc = require('swagger-jsdoc');
 
 const options = {
@@ -11,12 +12,12 @@ const options = {
     },
     servers: [
       {
-        url: 'http://localhost:3000',
-        description: 'Local Development Server',
+        url: 'https://0013-pustaka-kampus-pws.vercel.app',
+        description: 'Production Vercel Deployment',
       },
       {
-        url: 'https://0013-pustakakampus-pws.vercel.app',
-        description: 'Production Vercel Deployment',
+        url: 'http://localhost:3000',
+        description: 'Local Development Server',
       },
     ],
     components: {
@@ -29,7 +30,7 @@ const options = {
       },
     },
   },
-  apis: ['./src/routes/*.js'],
+  apis: [path.join(__dirname, '../routes/*.js')],
 };
 
 const swaggerSpec = swaggerJsdoc(options);
