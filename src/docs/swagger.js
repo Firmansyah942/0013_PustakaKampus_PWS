@@ -12,7 +12,7 @@ const options = {
     },
     servers: [
       {
-        url: 'https://0013-pustaka-kampus-pws.vercel.app',
+        url: 'https://0013-pustaka-kampus-pws-qqzo.vercel.app',
         description: 'Production Vercel Deployment',
       },
       {
