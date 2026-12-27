@@ -9,7 +9,7 @@ Backend REST API untuk sistem **PustakaKampus** (Aplikasi E-Library & Peminjaman
 - **Program Studi**: Teknologi Informasi — Universitas Muhammadiyah Yogyakarta
 
 ## Tautan Penting
-- **Link Repository GitHub**: `https://github.com/username/0013_PustakaKampus_PWS`
+- **Link Repository GitHub**: `https://github.com/Firmansyah942/0013_PustakaKampus_PWS.git`
 - **Link Deployment Vercel**: `https://0013-pustaka-kampus-pws.vercel.app/`
 - **Swagger UI Documentation**: `https://0013-pustaka-kampus-pws-qqzo.vercel.app/api-docs/#/`
 - **Entity Relationship Diagram (ERD)**: `https://docs.google.com/document/d/18uL97YBO6awHvCRLCbhW0tsw551fba6b5ewCotabfe8/edit?usp=sharing`
