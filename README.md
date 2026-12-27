@@ -10,8 +10,8 @@ Backend REST API untuk sistem **PustakaKampus** (Aplikasi E-Library & Peminjaman
 
 ## Tautan Penting
 - **Link Repository GitHub**: `https://github.com/username/0013_PustakaKampus_PWS`
-- **Link Deployment Vercel**: `https://0013-pustakakampus-pws.vercel.app`
-- **Swagger UI Documentation**: `https://0013-pustakakampus-pws.vercel.app/api-docs`
+- **Link Deployment Vercel**: `https://0013-pustaka-kampus-pws.vercel.app/`
+- **Swagger UI Documentation**: `https://0013-pustaka-kampus-pws-qqzo.vercel.app/api-docs/#/`
 - **Entity Relationship Diagram (ERD)**: `https://docs.google.com/document/d/18uL97YBO6awHvCRLCbhW0tsw551fba6b5ewCotabfe8/edit?usp=sharing`
 - **Use Case Diagram**: `https://docs.google.com/document/d/18uL97YBO6awHvCRLCbhW0tsw551fba6b5ewCotabfe8/edit?usp=sharing`
 
